@@ -1,5 +1,28 @@
 # Gcnc.svelte
 
+> # ⚠️ June 23: 
+> I got to a situation 
+> <wbr> where I think I need to refactor the code 
+> <wbr> so that it is better 
+> <wbr> and so it becomes easy to work with. 
+> <br> My idea now is to make it a library based on a global JSON... 
+> <wbr> it is so much better than the code in this repo.
+> 
+> I won't focus anymore on the UI/Design 
+> <wbr> but in real logic to make this work 
+> <br> (since from experience from this repo, 
+> <wbr> I used a lot of time in styling than coding the logic it self).
+> <br> Once everything will work, then I will make it stylable (with some simple tailwind classes)
+>
+> New code here: 
+> <wbr> https://github.com/Laaouatni/gcode-library-refactoring 
+> <wbr> (still in development, 
+> <wbr> don't use it, 
+> <wbr> unless you see the main branch with real code, 
+> <wbr> not only the readme and licence...)
+
+-----
+
 > **Archived learning project — not a finished application. Do not use it to create or run CNC programs.**
 
 Gcnc.svelte began as an idea for expressing CNC milling G-code through a more visual, component-based interface, inspired by the separation between HTML and CSS/Tailwind. The application never reached that goal. The most meaningful result is the Svelte learning captured in its archived implementation: animated route changes, a multi-page popup flow, pagination built around SvelteKit routes, shared state, and reusable UI components.
